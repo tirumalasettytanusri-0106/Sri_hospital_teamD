@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ramesh Hospital</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    background:linear-gradient(135deg,#e8f7ff,#ffffff);
+    color:#222;
+}
+
+/* NAV */
+nav{
+    background:#0b5ed7;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+    z-index:10;
+}
+nav a{
+    color:white;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:500;
+}
+
+/* SLIDER */
+.slider{
+    position:relative;
+    height:90vh;
+    overflow:hidden;
+}
+.slide{
+    position:absolute;
+    inset:0;
+    background-size:cover;
+    background-position:center;
+    opacity:0;
+    transition:opacity 1s;
+}
+.slide.active{
+    opacity:1;
+}
+.slider-content{
+    position:absolute;
+    inset:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    background:rgba(0,0,0,0.5);
+    color:white;
+}
+.slider-content h1{
+    font-size:48px;
+}
+.slider-content p{
+    font-size:18px;
+    margin-top:10px;
+}
+
+/* SECTION */
+section{
+    padding:70px 8%;
+}
+.section-title{
+    text-align:center;
+    font-size:34px;
+    color:#0b5ed7;
+    margin-bottom:40px;
+}
+
+/* CARDS */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+.card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+.card h3{
+    color:#0b5ed7;
+    margin-bottom:10px;
+}
+
+/* GALLERY */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:22px;
+}
+.gallery img{
+    width:100%;
+    border-radius:18px;
+}
+
+/* CONTACT */
+.contact{
+    background:#0b5ed7;
+    color:white;
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+}
+
+/* FOOTER */
+footer{
+    background:#073b87;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+    .slider-content h1{
+        font-size:30px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SLIDER -->
+<div class="slider">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1579684453423-f84349ef60b0')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1504439468489-c8920d796a29')"></div>
+
+    <div class="slider-content">
+        <div>
+            <h1>Ramesh Hospital</h1>
+            <p>24/7 Emergency • Modern Equipment • Trusted Doctors</p>
+        </div>
+    </div>
+</div>
+
+<!-- NAV -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#doctors">Doctors</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p style="max-width:900px;margin:auto;text-align:center;font-size:18px;">
+        Ramesh Hospital is a multi-speciality healthcare center providing affordable,
+        advanced, and compassionate medical care. We operate 24/7 with emergency services,
+        ICU facilities, and experienced medical professionals.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Emergency Care</h3>
+            <p>Round-the-clock emergency and trauma services.</p>
+        </div>
+        <div class="card">
+            <h3>Cardiology</h3>
+            <p>Heart diagnostics, ECG, and specialist consultations.</p>
+        </div>
+        <div class="card">
+            <h3>Orthopedics</h3>
+            <p>Bone, joint, and spine treatment with modern methods.</p>
+        </div>
+        <div class="card">
+            <h3>Diagnostics</h3>
+            <p>Fully equipped labs with fast and accurate reports.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FACILITIES -->
+<section id="facilities">
+    <h2 class="section-title">Facilities</h2>
+    <div class="cards">
+        <div class="card">ICU & CCU Units</div>
+        <div class="card">24/7 Pharmacy</div>
+        <div class="card">Ambulance Service</div>
+        <div class="card">Operation Theatres</div>
+    </div>
+</section>
+
+<!-- DOCTORS -->
+<section id="doctors">
+    <h2 class="section-title">Our Doctors</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e">
+        <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464">
+        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d">
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact">
+        <p>📍 Main Road, City Center</p>
+        <p>📞 +91 98765 43210</p>
+        <p>⏰ Open 24 Hours</p>
+        <p>📧 info@rameshhospital.com</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Ramesh Hospital | Caring for Life
+</footer>
+
+<script>
+let slides = document.querySelectorAll('.slide');
+let index = 0;
+
+setInterval(() => {
+    slides[index].classList.remove('active');
+    index = (index + 1) % slides.length;
+    slides[index].classList.add('active');
+}, 4000);
+</script>
+
+</body>
+</html>
